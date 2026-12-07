@@ -213,7 +213,7 @@ function App() {
 
               {result.eligible ? (
                 <p>Congratulations! The student meets all eligibility criteria.</p>
-              ) : (
+              ) : (  
                 <ul>
                   {result.reasons.map((reason, index) => (
                     <li key={index}>{reason}</li>

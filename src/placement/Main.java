@@ -11,7 +11,7 @@ public class Main {
             System.out.print("Attendance %: ");  int att = sc.nextInt();
             System.out.print("Backlogs: ");      int bl = sc.nextInt();
             System.out.print("Skill score: ");   int skill = sc.nextInt();
-
+ 
             new PlacementService().checkEligibility(new Student(name, cgpa, att, bl, skill));
         } catch (InputMismatchException e) {
             System.out.println("Error: please enter numbers where required.");
